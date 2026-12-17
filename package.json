@@ -1,0 +1,27 @@
+{
+  "name": "c-2",
+  "version": "0.1.19",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "type": "module",
+  "description": "Browser-first branching messenger prototype",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dexie": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5"
+  }
+}
