@@ -1339,3 +1339,22 @@ When revising the reusable workflow:
 - [ ] The prior version remains available as historical context.
 
 **Core invariants:** the workflow remains reusable across projects; each app's initial design identifies how it adopts the workflow; the maintenance document describes the accepted implementation; the AI executes and records all feasible required checks, code is accepted only after required checks pass, and unexecutable checks are explicitly blocked rather than silently delegated; every versioned artifact has its own independent SemVer history; failed candidates are not silently overwritten or treated as accepted; and the milestone document reconciles the app's initial design, maintenance knowledge, and accepted code.
+
+
+---
+
+## Current follow-up: responsive browser layouts (2026-12-27)
+
+The existing design already describes responsive behavior: wide layouts may place conversation navigation and branch paths beside chat; narrow layouts should prioritize the conversation and expose path navigation through a compact control. It also describes mobile-friendly branch lists, breadcrumbs, and sibling navigation instead of requiring a large interactive graph.
+
+**Clarification to the earlier platform scope:** mobile-native applications remain out of scope. Responsive support in the existing web application, including mobile browsers, is now an explicit follow-up.
+
+Before changing layout code:
+
+1. Inspect the current implementation to determine which responsive layouts and breakpoints already exist; do not assume the design notes are fully implemented.
+2. Identify gaps at smaller desktop window sizes and mobile viewport widths.
+3. Preserve the conversation-first narrow layout. Branch/path navigation must remain reachable without relying on a wide graph or permanently consuming the chat viewport.
+4. Test representative narrow desktop, portrait mobile, and landscape mobile viewports. Check scrolling, overflow, text readability, message composition, branch navigation, dialogs/menus, and touch target usability.
+5. Record what already worked, what changed, and the exact viewport/runtime checks performed. Do not describe mobile support as verified until it has been exercised in a browser.
+
+This is a responsive web-layout task, not a request to build or package a native mobile app.
